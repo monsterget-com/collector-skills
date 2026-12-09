@@ -1,0 +1,8 @@
+{
+  "version": "1.0.3",
+  "skill": "1.0.3",
+  "scrapers_api": "19144",
+  "extension_recommended": "1.12.0",
+  "extension_install_url": "https://monsterget.com/install",
+  "changelog": "v1.0.3: timeout 不再当成失败——新增 poll-task.sh 续查/续下载同一 taskId；大国家/语言组合可用 MONSTERGET_POLL_TIMEOUT 调整轮询窗口。"
+}

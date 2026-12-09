@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "note": "Build-time source of truth for files that are byte-identical across several skills. The runtime copies stay in each skill (a skill must remain installable on its own), but they are generated from here so a bug is fixed once. Run scripts/sync-vendor.sh --write after editing; CI runs --check and fails on drift. Files that legitimately differ per skill (update-skill.sh names its own repo path, set-download-dir.sh has two variants) are NOT listed — adding one here requires making it identical first.",
+  "groups": [
+    {
+      "id": "collector-scripts",
+      "source": "vendor/collectors",
+      "dest": "skills/{target}/scripts",
+      "targets": [
+        "tiktok-collector",
+        "x-collector",
+        "linkedin-collector",
+        "upwork-collector",
+        "app-reviews-collector"
+      ],
+      "files": [
+        "lib.sh",
+        "poll-task.sh",
+        "choose-browser.sh",
+        "focus-browser.ps1"
+      ],
+      "executable": ["poll-task.sh"]
+    }
+  ]
+}

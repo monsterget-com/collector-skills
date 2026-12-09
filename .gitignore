@@ -1,0 +1,29 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Python
+__pycache__/
+*.pyc
+
+# Scrape artifacts (CSV downloads, task dumps, local runs)
+runs/
+downloads/
+*.csv
+!skills/*/evals/**/*.csv
+
+# Local state written by run-scrape.sh
+.sync-state.json
+state.json
+
+# Installer artifacts (user-only, not part of this repo)
+.agents/
+.claude/
+.codex/
+skills-lock.json
+
+# Env / keys
+.env
+.env.*

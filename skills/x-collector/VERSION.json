@@ -1,0 +1,8 @@
+{
+  "version": "1.0.4",
+  "skill": "1.0.4",
+  "scrapers_api": "19144",
+  "extension_recommended": "1.8.0",
+  "extension_install_url": "https://monsterget.com/install",
+  "changelog": "v1.0.4: timeout 不再当成失败——新增 poll-task.sh 续查/续下载同一 taskId；批量轮询预算按数量自动放大（≈3 分钟/个 + 10 分钟，上限 4 小时）。"
+}
